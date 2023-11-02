@@ -1,0 +1,7 @@
+Tim Borst was een oud student van de HvA en hij vertelde over zijn werk de afgelopen jaren. Hij vertelde dat hij heel veel projecten aannam en op alles altijd 'ja' zei. Dit betekende dat hij heel veel projecten had, wat natuurlijk werk en geld oplevert. Maar soms werd het ook wel heel veel, en buiten zijn expertise. Hij is een Agency gestart met 2 vrienden, en toen hebben ze voor 50 euro per maand een soort van bezemkast gehuurd op Museumplein. Vanuit hun 'kantoor' konden ze de Amerikaanse ambassade zien. Hier hebben ze heel veel werk verricht, en hebben ze bijvoorbeeld de website voor Schweppes gemaakt. Een website voor Audi, en nog een heleboel meer.
+
+Uiteindelijk had hij 15 mensen in dienst, maar hij vertelde dat het erg belangrijk is om goed op je financien te letten. Aangezien al je mensen in dienst aan het einde van de maand natuurlijk ook nog betaald moeten worden. Hier is hij veel buiten zijn frontend veld gestapt, omdat hij op andere vlakken nodig was, en daardoor heeft hij nu een achterstand opgelopen bij het frontend. 
+
+Hij vertelde ook dat het essentieel is om goede facturen te schrijven. Omdat hij een keer al 'ja' zei op een project, en toen bleek het project 6 maanden langer te duren dan hij van te voren had verwacht. Dus hij heeft toen eigenlijk gewoon 6 maanden lang voor gratis gewerkt.
+
+Uiteindelijk vond hij dat de Agency teveel van zijn tijd in beslag nam en besloot hij rond de corona tijd te stoppen daar om zo meer tijd met zijn gezin te kunnen spenderen.
