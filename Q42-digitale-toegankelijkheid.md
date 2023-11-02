@@ -1,0 +1,6 @@
+We hadden een college van Johan van Q42. Hij heeft onder andere de website van 9292 ontworpen. In deze college legde hij (voor mij) voor de eerste keer uit hoe belangrijk toegankelijkheid is op je website. Mensen die doof zijn kunnen natuurlijk niks horen, dus is het belangrijk dat zij de mogelijkheid hebben om de klantenservice een bericht te sturen in plaats van te moeten bellen, bijvoorbeeld.
+Maar niet alleen met dove mensen moet rekening gehouden worden, zo ook met blinden, mensen zonder handen of bijvoorbeeld mensen die een andere taal spreken. Voor welke reden dan ook moet je website toegankelijk zijn voor iedereen.
+
+Om hier mee goed aan de slag te kunnen gaan, heeft Johan verteld dat je moet focussen op de behoefte van mensen. Wat als je niet goed kunt zien? Wat als je niet goed kunt horen? Of niet goed kunt bewegen? En wat als je het niet goed snapt? Dit zijn allemaal voorbeelden van dingen om rekening mee te houden. 
+
+Hierna spraken er nog twee mensen. Een man was een spreker aan de HvA, die in een rolstoel zat. Dus hij werd ook heel erg beperkt, ook omdat hij niet goed zijn handen kan gebruiken. Tot slot kwam er een dove vrouw spreken. Die ging verdiepen in de belangrijkheid van toegankelijkheid voor slecht horende mensen op je website. En eigenlijk in het algemeen ook.
