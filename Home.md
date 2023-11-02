@@ -6,4 +6,4 @@ Welcome to the we-love-web-notes wiki!
 
 * [Tim Borst](https://github.com/koeenm/we-love-web-notes/wiki/Gastspreker-Tim-Borst)
 
-* [Ischa Gast Schiphol toegankelijkheid](https://github.com/koeenm/we-love-web-notes/)
+* [Ischa Gast Schiphol toegankelijkheid](https://github.com/koeenm/we-love-web-notes/wiki/Q42-digitale-toegankelijkheid)
