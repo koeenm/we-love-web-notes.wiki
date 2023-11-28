@@ -1,5 +1,7 @@
 Welcome to the we-love-web-notes wiki!
 
+Hier zijn we love web notities te zien
+
 ## Inhoud 
 
 * [Q42 Digitale toegankelijkheid](https://github.com/koeenm/we-love-web-notes/wiki/Q42-digitale-toegankelijkheid)
